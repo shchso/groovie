@@ -939,3 +939,73 @@ if (folderArt) {
 
   observer.observe(second);
 })();
+
+// =========================================
+// 15. ОТПРАВКА ФОРМЫ + ЯНДЕКС МЕТРИКА
+// =========================================
+
+(() => {
+  'use strict';
+
+  const form = document.querySelector('.final-form-fields');
+  const message = document.querySelector('.final-form-message');
+
+  if (!form || !message || form.dataset.submitReady === 'true') {
+    return;
+  }
+
+  form.dataset.submitReady = 'true';
+
+  const button = form.querySelector('button[type="submit"]');
+  const originalButtonText = button.textContent;
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    if (button.disabled) return;
+
+    button.disabled = true;
+    button.textContent = 'ОТПРАВЛЯЕМ...';
+    message.textContent = '';
+
+    try {
+      const endpoint = form.action.replace(
+        'https://formsubmit.co/',
+        'https://formsubmit.co/ajax/',
+      );
+
+      const formData = new FormData(form);
+      const data = Object.fromEntries(formData.entries());
+
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify(data),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || result.success !== 'true') {
+        throw new Error(result.message || 'Ошибка отправки');
+      }
+
+      // Успешная заявка — фиксируем цель в Метрике.
+      if (typeof window.ym === 'function') {
+        window.ym(115289985, 'reachGoal', 'form_submit');
+      }
+
+      message.textContent = 'ЗАЯВКА УСПЕШНО ОТПРАВЛЕНА!';
+      form.reset();
+    } catch (error) {
+      console.error('Ошибка отправки формы:', error);
+
+      message.textContent = 'НЕ УДАЛОСЬ ОТПРАВИТЬ ЗАЯВКУ. ПОПРОБУЙТЕ ЕЩЁ РАЗ.';
+    } finally {
+      button.disabled = false;
+      button.textContent = originalButtonText;
+    }
+  });
+})();
