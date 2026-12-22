@@ -1,0 +1,113 @@
+.navigation a {
+  transition: opacity 0.3s ease;
+}
+
+.hero-logo {
+  animation: logo-appear 1s ease both;
+}
+
+.tag {
+  animation: tag-appear 0.8s ease both;
+}
+
+.tag-money {
+  animation-delay: 0.1s;
+}
+
+.tag-brand {
+  animation-delay: 0.2s;
+}
+
+.tag-success {
+  animation-delay: 0.3s;
+}
+
+.tag-popularity {
+  animation-delay: 0.4s;
+}
+
+.tag-sold {
+  animation-delay: 0.5s;
+}
+
+.tag-dance {
+  animation-delay: 0.6s;
+}
+
+.tag-blog {
+  animation-delay: 0.7s;
+}
+
+@keyframes logo-appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tag-appear {
+  from {
+    opacity: 0;
+    scale: 0.7;
+  }
+
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.hero-logo {
+  animation: grooviePulse 3s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes grooviePulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 3px rgba(100, 255, 230, 0.15))
+      drop-shadow(0 0 8px rgba(100, 255, 230, 0.08));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 10px rgba(100, 255, 230, 0.65))
+      drop-shadow(0 0 25px rgba(100, 255, 230, 0.35))
+      drop-shadow(0 0 45px rgba(100, 255, 230, 0.18));
+  }
+}
+
+/* =====================================
+   TARIFFS MARQUEE ANIMATION
+===================================== */
+
+.marquee-track {
+  animation: tariffs-marquee 25s linear infinite;
+}
+
+@keyframes tariffs-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Пауза при наведении */
+
+.tariffs-marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Учитываем настройки пользователя */
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}

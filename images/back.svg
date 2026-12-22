@@ -1,0 +1,34 @@
+<svg width="1386" height="692" viewBox="0 0 1386 692" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_1463_905" fill="#E10043"/>
+<mask id="stroke1_1463_905" fill="white">
+<use xlink:href="#stroke0_1463_905"/>
+</mask>
+<path d="M1366 0C1377.05 0 1386 8.95431 1386 20V672C1386 683.046 1377.05 692 1366 692H20C8.95431 692 0 683.046 0 672V20C8.11817e-06 8.95431 8.95431 0 20 0H1366Z" stroke-width="2" stroke="#6CFFF5" mask="url(#stroke1_1463_905)"/>
+<g filter="url(#filter0_ii_1463_905)">
+<use xlink:href="#stroke2_1463_905" fill="#B1B1B1" fill-opacity="0.17"/>
+<mask id="stroke3_1463_905" fill="white">
+<use xlink:href="#stroke2_1463_905"/>
+</mask>
+<path d="M1366 0C1377.05 0 1386 8.95431 1386 20V672C1386 683.046 1377.05 692 1366 692H20C8.95431 692 0 683.046 0 672V20C8.11817e-06 8.95431 8.95431 0 20 0H1366Z" stroke-width="2" stroke="#6CFFF5" mask="url(#stroke3_1463_905)"/>
+</g>
+<defs>
+<filter id="filter0_ii_1463_905" x="-40" y="-40" width="1466" height="772" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="40" dy="-40"/>
+<feGaussianBlur stdDeviation="75"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.425481 0 0 0 0 1 0 0 0 0 0.961699 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_1463_905"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-40" dy="40"/>
+<feGaussianBlur stdDeviation="75"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.423529 0 0 0 0 1 0 0 0 0 0.960784 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_1463_905" result="effect2_innerShadow_1463_905"/>
+</filter>
+<path id="stroke0_1463_905" d="M1366 0C1377.05 0 1386 8.95431 1386 20V672C1386 683.046 1377.05 692 1366 692H20C8.95431 692 0 683.046 0 672V20C8.11817e-06 8.95431 8.95431 0 20 0H1366Z"/>
+<path id="stroke2_1463_905" d="M1366 0C1377.05 0 1386 8.95431 1386 20V672C1386 683.046 1377.05 692 1366 692H20C8.95431 692 0 683.046 0 672V20C8.11817e-06 8.95431 8.95431 0 20 0H1366Z"/>
+</defs>
+</svg>

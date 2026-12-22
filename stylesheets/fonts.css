@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'Forma';
+  src: url(../fonts/FormaDJRCyrillicBanner-Regular-Testing.ttf)
+    format('truetype');
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Helvetica';
+  src: url(../fonts/helvetica_bold.otf) format('opentype');
+  font-style: bold;
+}

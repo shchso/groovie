@@ -1,0 +1,24 @@
+<svg width="1386" height="711" viewBox="0 0 1386 711" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_ii_1368_67)">
+<path d="M417 0C428.046 2.51257e-06 437 8.95439 437 20V54.8945C437 60.9697 441.925 65.8945 448 65.8945H1350C1369.88 65.8945 1386 82.0123 1386 101.895V674.998C1386 694.88 1369.88 710.998 1350 710.998H36C16.1178 710.998 0.000132486 694.88 0 674.998V101.895C0 82.0123 16.1178 65.8945 36 65.8945H37C43.0751 65.8945 48 60.9697 48 54.8945V20C48.0001 8.95439 56.9544 1.63075e-07 68 0H417Z" fill="#D9D9D9" fill-opacity="0.17"/>
+</g>
+<path d="M68 1.5H417C427.217 1.5 435.5 9.7828 435.5 20V54.8945C435.5 61.7981 441.096 67.3945 448 67.3945H1350C1369.05 67.3945 1384.5 82.8407 1384.5 101.895V674.998L1384.49 675.889C1384.02 694.531 1368.76 709.498 1350 709.498H36C16.9463 709.498 1.50013 694.052 1.5 674.998V101.895C1.5 82.8407 16.9462 67.3945 36 67.3945H37C43.9036 67.3945 49.5 61.7981 49.5 54.8945V20L49.5059 19.5225C49.7552 9.68465 57.6847 1.75513 67.5225 1.50586L68 1.5Z" stroke="#6CFFF5" stroke-width="3"/>
+<defs>
+<filter id="filter0_ii_1368_67" x="-40" y="-40" width="1466" height="790.998" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="40" dy="-40"/>
+<feGaussianBlur stdDeviation="75"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.425481 0 0 0 0 1 0 0 0 0 0.961699 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_1368_67"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-40" dy="40"/>
+<feGaussianBlur stdDeviation="75"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.423529 0 0 0 0 1 0 0 0 0 0.960784 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_1368_67" result="effect2_innerShadow_1368_67"/>
+</filter>
+</defs>
+</svg>

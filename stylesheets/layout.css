@@ -1,0 +1,3026 @@
+/* =========================================
+   1. БАЗОВЫЕ НАСТРОЙКИ
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: clip;
+}
+body {
+  display: block;
+  margin: 0 auto;
+  background: #131212;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  /* display: block;
+  user-select: none;
+  -webkit-user-drag: none; */
+}
+
+/* =========================================
+   2. ТИПОГРАФИКА
+========================================= */
+
+.headertext {
+  font-family: 'Helvetica';
+  font-size: 1.4vw;
+  letter-spacing: -0.06em;
+  font-weight: bold;
+}
+
+h1 {
+  font-family: 'Helvetica';
+  font-size: 4.4vw;
+  letter-spacing: -0.06em;
+  line-height: 123%;
+  font-weight: bold;
+}
+
+.bold {
+  font-family: 'Helvetica';
+  font-size: 1.6vw;
+  letter-spacing: -0.06em;
+  line-height: 106%;
+  font-weight: bold;
+}
+
+.medium {
+  font-family: 'Forma';
+  font-size: 1.4vw;
+  letter-spacing: 0.05em;
+  line-height: 98%;
+}
+
+.tiny {
+  font-family: 'Forma';
+  font-size: 1vw;
+  letter-spacing: 0.02em;
+  line-height: 100%;
+}
+
+/* =========================================
+   3. HEADER / НАВИГАЦИЯ
+========================================= */
+
+.header {
+  width: 100%;
+  height: 3vw;
+  background: #6cfff5;
+  display: flex;
+  align-items: center;
+  /* position: sticky; */
+  top: 0;
+  z-index: 20;
+  position: fixed;
+}
+
+.navigation {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.9vw;
+}
+
+.navigation a {
+  white-space: nowrap;
+  transition: opacity 0.3s ease;
+}
+
+.navigation a:hover {
+  opacity: 0.3vw;
+}
+
+/* =========================================
+   4. HERO / ПЕРВЫЙ ЭКРАН
+========================================= */
+
+.hero {
+  width: 100%;
+
+  padding-left: 1.4vw;
+  padding-top: 2vw;
+  margin-top: 3vw;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-art {
+  width: 100%;
+  height: 52.9vw;
+  position: relative;
+  isolation: isolate;
+}
+/* .physics-mask {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 8;
+  pointer-events: none;
+} */
+
+.hero-bubbles {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+}
+/* =========================================
+   5. ОБЩИЕ НАСТРОЙКИ SVG
+========================================= */
+
+.hero-art img {
+  display: block;
+  height: auto;
+  object-fit: contain;
+
+  position: absolute;
+
+  pointer-events: none;
+}
+
+/* =========================================
+   6. ПАПКИ И ЛИСТЫ
+   Порядок слоёв снизу вверх
+========================================= */
+
+.folder,
+.paper {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Самая нижняя папка */
+
+.folder-back-3 {
+  width: 96.3vw;
+  height: 28.6vw;
+
+  left: 0;
+  top: 0;
+
+  z-index: 1;
+}
+
+/* Нижний лист */
+
+.paper-back {
+  width: 37.3vw;
+  height: 20.8vw;
+
+  left: 13.8vw;
+  top: 3.6vw;
+
+  z-index: 2;
+}
+
+/* Вторая папка */
+
+.folder-back-2 {
+  width: 82.4vw;
+  height: 32.2vw;
+
+  left: 13.8vw;
+  top: 3vw;
+
+  z-index: 3;
+}
+
+/* Верхний лист */
+
+.paper-top {
+  width: 37.3vw;
+  height: 20.8vw;
+
+  left: 47.8vw;
+  top: 6.5vw;
+
+  z-index: 4;
+}
+
+/* Верхняя папка */
+
+.folder-top {
+  width: 96.3vw;
+  height: 49.3vw;
+
+  left: 0;
+  top: 3.6vw;
+  overflow: hidden;
+  z-index: 5;
+}
+
+/* =========================================
+   7. ЛОГОТИП GROOVIE
+========================================= */
+
+.hero-logo {
+  width: 87.4vw;
+  height: 21.5vw;
+
+  position: absolute;
+
+  left: 3.5vw;
+  top: 28vw;
+
+  z-index: 6;
+}
+
+/* =========================================
+   8. ЗВЁЗДОЧКИ
+========================================= */
+
+.hero-star {
+  position: absolute;
+  height: auto;
+  z-index: 7;
+}
+
+/* Первая звезда */
+
+.star-1 {
+  width: 21vw;
+  height: 21vw;
+
+  left: 1.3vw;
+  top: 5vw;
+}
+
+/* Вторая звезда */
+
+.star-2 {
+  width: 8.5vw;
+  height: 8.5vw;
+
+  left: 42.6vw;
+  top: 2vw;
+}
+
+/* Третья звезда */
+
+.star-3 {
+  width: 10.5vw;
+  height: 10.5vw;
+
+  left: 68.7vw;
+  top: 4vw;
+}
+
+/* Четвёртая звезда */
+
+.star-4 {
+  width: 11vw;
+  height: 11vw;
+
+  left: 84.9vw;
+  top: 7vw;
+}
+
+/* =========================================
+   9. ДОЛЛАР И REC
+========================================= */
+
+.hero-dollar {
+  position: absolute;
+
+  width: 12vw;
+  height: 11.5vw;
+
+  left: 8%;
+  top: 39%;
+
+  z-index: 7;
+}
+
+.hero-rec {
+  position: absolute;
+
+  width: 6.8vw;
+  height: 3vw;
+
+  right: 8%;
+  top: 37%;
+
+  z-index: 7;
+}
+
+/* =========================================
+   10. ОБЛАСТЬ ФИЗИКИ
+========================================= */
+
+.hero-bubbles {
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 8;
+
+  /*
+    Контейнер не перехватывает мышь.
+    Сами бабблы остаются интерактивными.
+  */
+
+  pointer-events: none;
+}
+
+/* =========================================
+   11. БАББЛЫ / ТЕГИ
+========================================= */
+
+.bubble {
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.2vw 1.4vw 0.6vw;
+
+  border-radius: 2.9vw;
+
+  color: #e10043;
+  background: #92002c;
+
+  white-space: nowrap;
+
+  font-family: 'Helvetica';
+  font-size: 2.5vw;
+  letter-spacing: -0.06em;
+  line-height: 106%;
+  font-weight: bold;
+
+  /*
+    Настройки для Matter.js
+  */
+
+  pointer-events: auto;
+
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+
+  touch-action: none;
+
+  transform-origin: center center;
+
+  will-change: transform;
+}
+
+.bubble:active {
+  cursor: grabbing;
+}
+
+/* =========================================
+   12. СВЕТЯЩИЙСЯ КОНТУР ПАПКИ
+========================================= */
+
+.folder-glow {
+  position: absolute;
+
+  width: 96.3vw;
+  height: 49.3vw;
+
+  left: 0;
+  top: 3.6vw;
+
+  z-index: 9;
+
+  fill-opacity: 17%;
+
+  pointer-events: none;
+}
+
+/* =========================================
+   13. АДАПТИВНОСТЬ
+========================================= */
+
+@media (max-width: 768px) {
+  .header {
+    height: 42px;
+    min-height: 42px;
+  }
+
+  .navigation {
+    padding: 0 2vw;
+    gap: 2vw;
+  }
+
+  .navigation a {
+    font-size: 10px;
+  }
+
+  .hero {
+    padding-left: 1.4vw;
+    padding-top: 2vw;
+  }
+
+  .bubble {
+    font-size: 2.5vw;
+    padding: 0.4vw 1.5vw;
+  }
+}
+
+/* =====================================
+   ФИЗИКА ЗВЁЗД, ДОЛЛАРА И REC
+===================================== */
+
+.hero-star,
+.hero-dollar,
+.hero-rec {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  will-change: transform;
+}
+
+.hero-star:active,
+.hero-dollar:active,
+.hero-rec:active {
+  cursor: grabbing;
+}
+
+/* Все физические элементы находятся
+   поверх папки и под светящимся контуром */
+
+.hero-bubbles {
+  z-index: 8;
+}
+
+.hero-star,
+.hero-dollar,
+.hero-rec {
+  z-index: 8;
+}
+
+.folder-glow {
+  z-index: 9;
+  pointer-events: none;
+}
+/* .folder-hover-zone {
+  position: absolute;
+  z-index: 20;
+  cursor: pointer;
+}
+
+.folder-hover-zone-3 {
+  left: 15.2%;
+  top: 3.5%;
+  width: 27.5%;
+  height: 4.5%;
+  clip-path: polygon(0 100%, 0 70%, 5% 0, 95% 0, 100% 70%, 100% 100%);
+}
+
+.folder-hover-zone-2 {
+  left: 62.5%;
+  top: 9%;
+  width: 23.5%;
+  height: 4.5%;
+  clip-path: polygon(0 100%, 0 70%, 5% 0, 95% 0, 100% 70%, 100% 100%);
+}
+/* Плавное движение задних папок */
+
+.folder-back-2,
+.folder-back-3 {
+  transition: top 2s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: top;
+}
+
+/* Нижняя папка */
+.folder-back-3.folder-lifted {
+  top: -1.2vw;
+}
+
+/* Вторая папка */
+.folder-back-2.folder-lifted {
+  top: 1.8vw;
+}
+
+.second {
+  display: flex;
+  height: 60vw;
+  flex-direction: row;
+  padding-left: 0.9vw;
+  gap: 12.8vw;
+  position: relative;
+  /* margin-bottom: 4.9vw; */
+}
+.second .tiny {
+  color: #e10043;
+}
+.second h1 {
+  color: #fff;
+}
+.second .medium {
+  color: #fff;
+}
+.info {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5vw;
+  margin-left: 35.8vw;
+}
+.righttext {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5vw;
+  margin-top: 8vw;
+}
+.righttext h1 {
+  background-color: #131212;
+}
+.righttext .medium {
+  background-color: #131212;
+}
+.star {
+  width: 0.8vw;
+  height: 0.8vw;
+}
+.photo img {
+  /* width: 45.3vw;
+  height: 58.5vw; */
+  object-fit: contain;
+  display: block;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+.photo {
+  width: 40.8vw;
+  height: 51vw;
+  margin-top: 2.7vw;
+  margin-left: 1.6vw;
+  border-radius: 1.4vw;
+  z-index: 1;
+}
+.righttext .star:last-child {
+  margin-top: 13vw;
+  margin-left: 40vw;
+}
+.table2 {
+  color: #e10043;
+  background-color: #6cfff5;
+  border-radius: 0.7vw;
+  padding-top: 0.5vw;
+  padding-left: 2vw;
+  padding-right: 2vw;
+  height: 2.7vw;
+  width: 16.4vw;
+  position: absolute;
+  transform: rotate(-5.96deg);
+  margin-top: 51.6vw;
+  margin-left: 24.5vw;
+  z-index: 2;
+}
+.table1 {
+  color: #e10043;
+  background-color: #6cfff5;
+  border-radius: 0.7vw;
+  padding-top: 0.5vw;
+  padding-left: 2vw;
+  padding-right: 2vw;
+  height: 2.7vw;
+  width: 13.8vw;
+  position: absolute;
+  transform: rotate(-6.34deg);
+  margin-top: 10vw;
+  margin-left: 1vw;
+  z-index: 2;
+}
+/* .second .photo,
+.second .righttext {
+  position: relative;
+  z-index: 1;
+}
+
+.second .table1,
+.second .table2 {
+  position: relative;
+  z-index: 2;
+} */
+/* =====================================
+   THIRD SCREEN
+===================================== */
+
+.third {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7vw;
+  padding-left: 1.9vw;
+  /* padding-top: 4.9vw; */
+  background-color: #131212;
+  white-space: normal;
+}
+
+/* =====================================
+   TOP BLOCK
+===================================== */
+
+.third-top {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0.7vw;
+}
+
+/* Заголовок */
+
+.third-title {
+  width: 42%;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.third-title h1 {
+  color: #ffffff;
+  margin: 0;
+}
+
+/* Контейнер двух верхних карточек */
+
+.third-top-cards {
+  width: 56%;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: row;
+  gap: 0.7vw;
+}
+
+/* =====================================
+   BOTTOM BLOCK
+===================================== */
+
+.third-bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 0.7vw;
+}
+
+/* Контейнер двух нижних карточек */
+
+.third-bottom-cards {
+  width: 56%;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: row;
+  gap: 0.7vw;
+}
+
+/* =====================================
+   CARDS
+===================================== */
+
+.info-card {
+  width: 50%;
+  height: 30.6vw;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.55vw 2.4vw;
+  background-color: #ffffff;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  border-radius: 1.5vw;
+  overflow: hidden;
+}
+
+/* Фоны карточек */
+
+.card-one {
+  background-image: url('../images/card1.svg');
+  width: 27vw;
+  height: 30.1vw;
+}
+
+.card-two {
+  background-image: url('../images/card2.svg');
+  width: 27vw;
+  height: 30.1vw;
+}
+
+.card-three {
+  background-image: url('../images/card3.svg');
+  width: 27vw;
+  height: 30.1vw;
+}
+
+.card-four {
+  background-image: url('../images/card4.svg');
+  width: 27vw;
+  height: 30.1vw;
+}
+
+/* =====================================
+   CARD BADGE
+===================================== */
+
+.card-badge {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
+  padding: 0.4vw 0.7vw;
+  background-color: #92002c;
+  color: #ffffff;
+  border-radius: 2vw;
+  white-space: nowrap;
+}
+
+/* =====================================
+   CARD CONTENT
+===================================== */
+
+.card-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2.7vw;
+}
+
+/* Заголовки карточек */
+
+.info-card h2 {
+  margin: 0;
+  color: #861b38;
+}
+
+/* Заголовок с подзаголовком */
+
+.card-heading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35vw;
+}
+
+.card-heading p {
+  margin: 0;
+}
+
+/* =====================================
+   CARD LIST
+===================================== */
+
+.card-list {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 2.1vw;
+
+  margin-top: 2vw;
+}
+
+/* Одна строка списка */
+
+.card-item {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+
+  gap: 0.9vw;
+}
+
+/* Текст внутри пункта */
+
+.card-item-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 0.4vw;
+
+  min-width: 0;
+}
+
+.card-item p {
+  margin: 0;
+  color: #861b38;
+}
+
+/* Звёздочка */
+
+/* .card-item .star {
+  flex-shrink: 0;
+} */
+
+/* =====================================
+   INDIVIDUAL CARD SETTINGS
+===================================== */
+
+/* Карточка 01 */
+
+.card-one .card-list {
+  gap: 2.1vw;
+}
+
+/* Карточка 02 */
+
+.card-two .card-content {
+  margin-top: 2.7vw;
+}
+
+.card-two .card-list {
+  margin-top: 4.2vw;
+  gap: 1.7vw;
+}
+
+/* Карточка 03 */
+
+.card-three .card-list {
+  margin-top: 4.1vw;
+  gap: 1.6vw;
+}
+
+/* Карточка 04 */
+
+.card-four .card-content {
+  flex: 1;
+  justify-content: space-between;
+  margin-top: 2.7vw;
+}
+
+.card-four .card-list {
+  margin-top: auto;
+  gap: 2.1vw;
+}
+
+/* =====================================
+   RIGHT BOTTOM BLOCK
+===================================== */
+
+.third-aside {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding-top: 1.8vw;
+  padding-bottom: 0.1vw;
+}
+
+/* Маленькая подпись "программа" */
+
+.program-label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-left: 34.5vw;
+
+  gap: 0.5vw;
+}
+
+.program-label p {
+  margin: 0;
+  color: #e10043;
+}
+
+/* Нижняя подпись */
+
+.third-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  margin-left: 14.4vw;
+
+  gap: 1vw;
+}
+
+.third-footer p {
+  max-width: 26vw;
+  margin: 0;
+  color: #ffffff;
+}
+
+.third-footer .star {
+  flex-shrink: 0;
+  margin-left: 1vw;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+/* @media (max-width: 900px) {
+  .third {
+    gap: 2vw;
+    padding: 3vw;
+  }
+
+  .third-top,
+  .third-bottom {
+    flex-direction: column;
+    gap: 2vw;
+  }
+
+  .third-title {
+    width: 100%;
+  }
+
+  .third-top-cards,
+  .third-bottom-cards {
+    width: 100%;
+    gap: 1.5vw;
+  }
+
+  .info-card {
+    height: 43vw;
+    padding: 2.5vw 3vw;
+    border-radius: 2vw;
+  }
+
+  .card-content {
+    margin-top: 3vw;
+  }
+
+  .card-list {
+    gap: 2.5vw;
+    margin-top: 2.5vw;
+  }
+
+  .card-two .card-list,
+  .card-three .card-list {
+    margin-top: 3vw;
+  }
+
+  .third-aside {
+    width: 100%;
+    padding-top: 1vw;
+    gap: 5vw;
+  }
+
+  .third-footer p {
+    max-width: 60vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .third {
+    gap: 5vw;
+    padding: 5vw;
+  }
+
+  .third-top,
+  .third-bottom {
+    gap: 4vw;
+  }
+
+  .third-top-cards,
+  .third-bottom-cards {
+    flex-direction: column;
+    gap: 4vw;
+  }
+
+  .info-card {
+    width: 100%;
+    height: auto;
+    min-height: 100vw;
+
+    padding: 5vw 6vw;
+    border-radius: 4vw;
+  }
+
+  .card-content {
+    margin-top: 7vw;
+  }
+
+  .card-list {
+    gap: 6vw;
+    margin-top: 6vw;
+  }
+
+  .card-two .card-list,
+  .card-three .card-list {
+    margin-top: 8vw;
+  }
+
+  .card-four .card-content {
+    gap: 10vw;
+  }
+
+  .third-aside {
+    gap: 10vw;
+  }
+
+  .third-footer p {
+    max-width: 75vw;
+  }
+} */
+
+/* =====================================
+   FOURTH SCREEN
+===================================== */
+
+.fourth {
+  width: 100%;
+  min-height: 55vw;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  margin-top: 4vw;
+  overflow: hidden;
+  white-space: normal;
+  position: relative;
+}
+.basephoto {
+  width: 30.3vw;
+  height: 41.9vw;
+  position: absolute;
+  z-index: 2;
+  margin-top: 3.5vw;
+  margin-left: 19vw;
+}
+.prophoto {
+  width: 31vw;
+  height: 48vw;
+  position: absolute;
+  z-index: 2;
+  margin-top: 7vw;
+  margin-left: 69vw;
+}
+/* =====================================
+   MARQUEE
+===================================== */
+
+.tariffs-marquee {
+  width: 100%;
+  height: 2.5vw;
+  min-height: 2.5vw;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+
+  background-color: #6cfff5;
+}
+
+.marquee-track {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  width: max-content;
+}
+
+.marquee-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  flex-shrink: 0;
+  gap: 3.5vw;
+
+  padding-right: 3.5vw;
+}
+
+.marquee-content p {
+  margin: 0;
+
+  font-family: 'Helvetica';
+  font-size: 1.2vw;
+  font-weight: bold;
+  letter-spacing: -0.05em;
+
+  color: #111111;
+  white-space: nowrap;
+}
+
+/* =====================================
+   TARIFFS CONTAINER
+===================================== */
+
+.tariffs-container {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  /* align-items: center;
+  justify-content: space-between; */
+  gap: 9vw;
+  margin-left: 5vw;
+  margin-top: 5vw;
+}
+
+/* =====================================
+   TARIFF CARD
+===================================== */
+
+.tariff-card {
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  z-index: 1;
+  transform-origin: center center;
+}
+
+/* Фоны папок */
+
+.tariff-base {
+  background-image: url('../images/tarif1.svg');
+  width: 40.8vw;
+  height: 41.5vw;
+}
+
+.tariff-pro {
+  background-image: url('../images/tarif2.svg');
+  width: 40.8vw;
+  height: 41.5vw;
+}
+
+/* =====================================
+   CARD CONTENT
+===================================== */
+
+.tariff-content {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 5.8vw 4.1vw 2.6vw;
+}
+
+/* =====================================
+   BADGE
+===================================== */
+
+.tariff-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.3vw 0.75vw;
+
+  border-radius: 2vw;
+
+  background-color: #c52e50;
+  color: #ffffff;
+
+  white-space: nowrap;
+}
+
+.tariff-pro .tariff-badge {
+  background-color: #9af4ed;
+  color: #111111;
+}
+
+/* =====================================
+   TITLE
+===================================== */
+
+.tariff-title {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 0.1vw;
+
+  margin-top: 4vw;
+}
+
+.tariff-title p {
+  margin: 0;
+  color: #111111;
+}
+
+.tariff-logo {
+  display: block;
+
+  width: 15vw;
+  height: 4.5vw;
+
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* =====================================
+   DIVIDER
+===================================== */
+
+.tariff-divider {
+  width: 100%;
+  height: 0.08vw;
+  min-height: 1px;
+
+  background-color: #b52c4b;
+
+  margin-top: 1vw;
+  margin-bottom: 1.5vw;
+}
+
+/* =====================================
+   FEATURES
+===================================== */
+
+.tariff-features {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 0.8vw;
+}
+
+.tariff-feature {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+
+  gap: 0.9vw;
+}
+
+.feature-star {
+  flex-shrink: 0;
+
+  font-size: 1.1vw;
+  line-height: 1;
+  color: #111111;
+}
+
+.feature-text {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 0.15vw;
+}
+
+.feature-text p {
+  margin: 0;
+  color: #111111;
+}
+
+/* Неактивные пункты в тарифе БАЗА */
+
+.feature-disabled {
+  opacity: 0.25;
+}
+
+/* =====================================
+   PRICE AND BUTTON
+===================================== */
+
+.tariff-footer {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 1.5vw;
+}
+
+.tariff-price,
+.tariff-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.75vw 1.3vw;
+
+  border-radius: 3vw;
+}
+
+.tariff-price {
+  background-color: #c52e50;
+  color: #ffffff;
+}
+
+.tariff-price p {
+  margin: 0;
+  color: #ffffff;
+}
+
+.tariff-button {
+  border: none;
+
+  background-color: #c52e50;
+  color: #ffffff;
+
+  cursor: pointer;
+}
+
+.tariff-button p {
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Цвета кнопки и цены PRO */
+
+.tariff-pro .tariff-price,
+.tariff-pro .tariff-button {
+  background-color: #6cfff5;
+}
+
+.tariff-pro .tariff-price p,
+.tariff-pro .tariff-button p {
+  color: #111111;
+}
+
+/* =====================================
+   CARD ROTATION
+===================================== */
+
+/* Сначала карточки стоят ровно */
+
+.tariff-base,
+.tariff-pro {
+  transform: rotate(0deg);
+}
+
+/* Затем задаём наклон */
+
+.tariff-base {
+  transform: rotate(-10.1deg);
+}
+
+.tariff-pro {
+  transform: rotate(5.6deg);
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .tariffs-container {
+    gap: 5vw;
+    padding: 8vw 2vw;
+  }
+
+  .tariff-card {
+    width: 44vw;
+    height: 46vw;
+  }
+
+  .tariff-content {
+    padding: 6.5vw 4vw 3vw;
+  }
+
+  .tariff-features {
+    gap: 1.2vw;
+  }
+}
+
+@media (max-width: 600px) {
+  .tariffs-marquee {
+    height: 7vw;
+    min-height: 7vw;
+  }
+
+  .marquee-content p {
+    font-size: 3vw;
+  }
+
+  .tariffs-container {
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12vw;
+
+    padding: 12vw 5vw 15vw;
+  }
+
+  .tariff-card {
+    width: 85vw;
+    height: 87vw;
+  }
+
+  .tariff-content {
+    padding: 12vw 8vw 6vw;
+  }
+
+  .tariff-title {
+    margin-top: 4vw;
+  }
+
+  .tariff-logo {
+    width: 32vw;
+    height: 10vw;
+  }
+
+  .tariff-divider {
+    margin-top: 2vw;
+    margin-bottom: 3vw;
+  }
+
+  .tariff-features {
+    gap: 2vw;
+  }
+
+  .tariff-footer {
+    margin-top: auto;
+  }
+}
+
+/* ========================================
+   SIXTH SCREEN — FAQ
+======================================== */
+
+.sixth {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2vw;
+
+  padding: 2.5vw 1.7vw 4vw;
+
+  background-color: #ffffff;
+  white-space: normal;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.faq-header {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.faq-header h1 {
+  margin: 0;
+  color: #111111;
+}
+
+.faq-label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.3vw;
+
+  padding-top: 0.4vw;
+
+  color: #c52e50;
+}
+
+.faq-label p {
+  margin: 0;
+}
+
+.faq-label-star {
+  font-size: 0.9vw;
+  color: #c52e50;
+}
+
+/* ========================================
+   FAQ LIST
+======================================== */
+
+.faq-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.7vw;
+}
+
+.faq-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========================================
+   FAQ CARD
+======================================== */
+
+.faq-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+
+  padding: 2.71vw 3.26vw;
+
+  box-sizing: border-box;
+  border-radius: 1.3vw;
+
+  background-color: #cf294d;
+  color: #ffffff;
+
+  box-shadow:
+    inset 0 0 0.8vw 0.4vw #83f6ed,
+    inset 0 0 1.5vw 0.8vw #83f6ed,
+    inset 0 0 2.2vw 1vw rgba(131, 246, 237, 0.85),
+    inset 0 0 3vw 1.2vw rgba(131, 246, 237, 0.35);
+
+  transition: box-shadow 0.4s ease;
+}
+
+/* ========================================
+   QUESTION
+======================================== */
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2vw;
+}
+
+.faq-question p {
+  margin: 0;
+  color: #ffffff;
+}
+
+/* ========================================
+   PLUS / MINUS ICONS
+======================================== */
+
+.faq-toggle {
+  width: 2.2vw;
+  height: 2.2vw;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+}
+
+.faq-plus,
+.faq-check {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: absolute;
+
+  transition:
+    opacity 0.3s ease,
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-plus img,
+.faq-check img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+/* Закрытая карточка — плюс */
+
+.faq-plus {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+.faq-check {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.5);
+}
+
+/* Открытая карточка — минус */
+
+.faq-item:hover .faq-plus {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.5);
+}
+
+.faq-item:hover .faq-check {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+/* ========================================
+   ANSWER
+======================================== */
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+
+  opacity: 0;
+
+  transition:
+    grid-template-rows 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.35s ease;
+}
+
+.faq-answer-inner {
+  min-height: 0;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.8vw;
+
+  transition: padding 0.45s ease;
+}
+
+.faq-answer-inner p {
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Раскрытие ответа */
+
+.faq-item:hover .faq-answer {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.faq-item:hover .faq-answer-inner {
+  padding-top: 2.08vw;
+}
+
+/* ========================================
+   HOVER — CARD SHADOW
+======================================== */
+
+.faq-item:hover .faq-card {
+  box-shadow:
+    inset 0 0 0.9vw 0.5vw #83f6ed,
+    inset 0 0 1.7vw 0.9vw #83f6ed,
+    inset 0 0 2.5vw 1.2vw rgba(131, 246, 237, 0.9),
+    inset 0 0 3.5vw 1.5vw rgba(131, 246, 237, 0.45);
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+  .sixth {
+    padding: 4vw 2vw 6vw;
+    gap: 3vw;
+  }
+
+  .faq-list {
+    gap: 2vw;
+  }
+
+  .faq-card {
+    padding: 3.5vw 3.26vw;
+    border-radius: 1.8vw;
+  }
+
+  .faq-toggle {
+    width: 3vw;
+    height: 3vw;
+  }
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .sixth {
+    padding: 7vw 4vw 10vw;
+    gap: 5vw;
+  }
+
+  .faq-header {
+    align-items: center;
+  }
+
+  .faq-label {
+    gap: 1vw;
+  }
+
+  .faq-label-star {
+    font-size: 2.5vw;
+  }
+
+  .faq-list {
+    gap: 3vw;
+  }
+
+  .faq-card {
+    padding: 5vw;
+    border-radius: 3vw;
+  }
+
+  .faq-question {
+    gap: 3vw;
+  }
+
+  .faq-toggle {
+    width: 6vw;
+    height: 6vw;
+  }
+
+  .faq-answer-inner {
+    gap: 2vw;
+  }
+
+  .faq-item:hover .faq-answer-inner {
+    padding-top: 3vw;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-answer,
+  .faq-answer-inner,
+  .faq-card,
+  .faq-plus,
+  .faq-check {
+    transition: none !important;
+  }
+}
+/* html,
+body {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  position: static !important;
+}
+
+.hero {
+  position: relative !important;
+} */
+/* =========================================
+   ПЕРЕТАСКИВАНИЕ ДЕКОРАЦИЙ
+========================================= */
+
+/* Контейнер бабблов не перехватывает клики */
+.hero-bubbles {
+  pointer-events: none;
+}
+
+/* Сами бабблы остаются интерактивными */
+.bubble {
+  pointer-events: auto;
+  cursor: grab;
+}
+
+/* Звёзды, доллар и REC можно хватать */
+.hero-star,
+.hero-dollar,
+.hero-rec {
+  pointer-events: auto;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Светящийся слой не перекрывает объекты */
+.folder-glow {
+  pointer-events: none;
+}
+/* Разрешаем перетаскивать декоративные элементы */
+
+.hero-star,
+.hero-dollar,
+.hero-rec {
+  pointer-events: auto !important;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.hero-star:active,
+.hero-dollar:active,
+.hero-rec:active {
+  cursor: grabbing;
+}
+/* =========================================
+   SECOND SCREEN — SCROLL ANIMATION
+========================================= */
+
+/* =================================
+   АНИМАЦИЯ ВТОРОГО ЭКРАНА
+================================= */
+
+/* TABLE 1 */
+
+.second .table1 {
+  opacity: 0;
+  translate: 0 2vw;
+
+  transform: rotate(-6.34deg);
+
+  transition:
+    opacity 0.8s ease,
+    translate 0.8s ease;
+}
+
+/* TABLE 2 */
+
+.second .table2 {
+  opacity: 0;
+  translate: 0 2vw;
+
+  transform: rotate(-5.96deg);
+
+  transition:
+    opacity 0.8s ease,
+    translate 0.8s ease;
+}
+
+/* PHOTO */
+
+.second .photo {
+  opacity: 0;
+  translate: -3vw 0;
+
+  transition:
+    opacity 0.9s ease,
+    translate 0.9s ease;
+}
+
+/* RIGHT TEXT */
+
+.second .righttext {
+  opacity: 0;
+  translate: 3vw 0;
+
+  transition:
+    opacity 0.9s ease,
+    translate 0.9s ease;
+}
+
+/* =================================
+   ПОЯВЛЕНИЕ ЭЛЕМЕНТОВ
+================================= */
+
+.second.is-visible .table1 {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: 0s;
+}
+
+.second.is-visible .table2 {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: 0.15s;
+}
+
+.second.is-visible .photo {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: 0.3s;
+}
+
+.second.is-visible .righttext {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: 0.45s;
+}
+/* =====================================
+   THIRD SCREEN — CARD ANIMATION
+===================================== */
+
+/* Общие настройки карточек */
+
+.third .info-card {
+  opacity: 0;
+  transition:
+    opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
+    translate 1s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+
+  box-shadow: 0 0 0 rgba(108, 255, 245, 0);
+  will-change: opacity, translate;
+}
+
+/* ВЕРХНИЙ РЯД — ВЫЕЗЖАЕТ СПРАВА */
+
+.third .card-one,
+.third .card-two {
+  translate: 7vw 0;
+}
+
+/* НИЖНИЙ РЯД — ВЫЕЗЖАЕТ СЛЕВА */
+
+.third .card-three,
+.third .card-four {
+  translate: -7vw 0;
+}
+
+/* ПРАВАЯ ЧАСТЬ */
+
+.third .third-aside {
+  opacity: 0;
+  translate: 3vw 0;
+
+  transition:
+    opacity 1s ease,
+    translate 1s ease;
+
+  transition-delay: 0.35s;
+  will-change: opacity, translate;
+}
+
+/* =====================================
+   АКТИВАЦИЯ
+===================================== */
+
+.third.is-visible .info-card {
+  opacity: 1;
+  translate: 0 0;
+}
+
+.third.is-visible .third-aside {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Задержки карточек */
+
+.third.is-visible .card-one {
+  transition-delay: 0.05s;
+}
+
+.third.is-visible .card-two {
+  transition-delay: 0.2s;
+}
+
+.third.is-visible .card-three {
+  transition-delay: 0.35s;
+}
+
+.third.is-visible .card-four {
+  transition-delay: 0.5s;
+}
+
+/* =====================================
+   HOVER — ВНЕШНЕЕ СВЕЧЕНИЕ
+===================================== */
+
+@media (hover: hover) and (pointer: fine) {
+  .third .info-card:hover {
+    box-shadow:
+      0 0 10px #6cfff5,
+      0 0 20px #6cfff5,
+      0 0 30px #6cfff5;
+  }
+}
+
+/* =========================================
+   LAST SCREEN
+========================================= */
+
+.last {
+  width: 100%;
+  min-height: 100svh;
+  background-color: #ffffff;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.last * {
+  box-sizing: border-box;
+}
+
+.last .final-scene {
+  width: 100%;
+  min-height: 100svh;
+  padding: 2vw 1.4vw;
+  display: flex;
+  flex-direction: column;
+  gap: 10vw;
+  position: relative;
+}
+
+/* =========================================
+   TOP LABELS
+========================================= */
+
+.last .final-label {
+  display: flex;
+  align-items: center;
+  gap: 0.7vw;
+  min-height: 2.5vw;
+  position: relative;
+  z-index: 5;
+}
+.finallabele {
+  display: flex;
+  flex-direction: row;
+  gap: 85.4vw;
+  margin-bottom: 5vw;
+}
+/* .last .final-label img {
+  display: block;
+  width: 1.5vw;
+  height: 1.5vw;
+  object-fit: contain;
+  flex-shrink: 0;
+} */
+
+.last .final-label p {
+  margin: 0;
+  color: #e10043;
+}
+
+.last .final-label-left {
+  align-self: flex-start;
+}
+
+.last .final-label-left p {
+  display: none;
+}
+
+.last .final-label-right {
+  align-self: flex-end;
+}
+
+/* =========================================
+   ENVELOPE POSITION
+========================================= */
+
+.last .final-envelope-position {
+  width: 96.04vw;
+  height: 48.26vw;
+  max-width: none;
+  max-height: none;
+
+  position: absolute;
+  left: 50%;
+  top: 57%;
+
+  opacity: 0;
+  transform: translate(-50%, calc(-50% + 15vw)) scale(0.94);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  perspective: 1800px;
+  z-index: 2;
+  will-change: transform, opacity;
+}
+
+/* =========================================
+   3D ENVELOPE
+========================================= */
+
+.last .final-envelope-3d {
+  width: 100%;
+  height: 100%;
+
+  position: relative;
+
+  transform: rotateY(0deg);
+  transform-style: preserve-3d;
+  transition: transform 1.5s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.last.is-flipped .final-envelope-3d {
+  transform: rotateY(180deg);
+}
+
+.last .envelope-face {
+  width: 100%;
+  height: 100%;
+
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.last .envelope-front {
+  transform: rotateY(0deg);
+  z-index: 2;
+}
+
+.last .envelope-back {
+  transform: rotateY(180deg);
+}
+
+.last .envelope-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* =========================================
+   FORM ON THE BACK
+========================================= */
+
+.last .final-form {
+  position: absolute;
+  z-index: 3;
+  width: 48%;
+  height: 75%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6vw;
+  color: #ffffff;
+  opacity: 0;
+  visibility: hidden;
+
+  transition:
+    opacity 0.7s ease,
+    visibility 0s linear 0.7s;
+}
+.center {
+  text-align: center;
+  font-family: 'Forma';
+  font-size: 1.4vw;
+  letter-spacing: 0.05em;
+  line-height: 98%;
+}
+
+.last.is-flipped .final-form {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 0.7s ease 0.65s,
+    visibility 0s linear 0.65s;
+}
+
+.last .final-form-title {
+  margin: 0;
+  text-align: center;
+}
+
+.final-form-description .medium {
+  margin: 0;
+
+  text-align: center;
+}
+
+.last .final-start {
+  font-family: 'Forma';
+  font-size: 1.4vw;
+  letter-spacing: 0.05em;
+  line-height: 98%;
+  width: 8.5vw;
+  height: 2.5vw;
+  color: #e10043;
+  background-color: #6cfff5;
+  position: absolute;
+  padding-top: 0.6vw;
+  padding-left: 1.1vw;
+  border-radius: 0.7vw;
+  left: 36vw;
+  top: 11.6vw;
+  transform: rotate(8.75deg);
+}
+
+.last .final-form-fields {
+  width: 40.9vw;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.8vw;
+}
+
+.last .final-form-fields input {
+  width: 40.9vw;
+  height: 4.7vw;
+  padding-top: 0.5vw;
+  padding-left: 2vw;
+  border-radius: 1.4vw;
+  color: #ffffff;
+  background-color: rgba(108, 255, 245, 60%);
+}
+
+.last .final-form-fields input::placeholder {
+  color: #fff;
+  opacity: 0.8;
+}
+
+.last .final-form-fields button {
+  width: 40.9vw;
+  height: 4.7vw;
+  border-radius: 1.4vw;
+
+  background: rgba(108, 255, 245, 1);
+  color: #92002c;
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+}
+
+.last .final-form-fields button:hover {
+  opacity: 0.8;
+}
+
+.last .final-form-message {
+  /* margin: 0;
+  font-family: Helvetica, sans-serif;
+  font-size: 0.9vw;
+  color: #f2fa54;
+  text-align: center; */
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .last .final-scene {
+    padding: 3vw 2vw;
+  }
+
+  .last .final-label img {
+    width: 2vw;
+    height: 2vw;
+  }
+
+  .last .final-label p {
+    font-size: 1.6vw;
+  }
+
+  .last .final-form {
+    gap: 1.5vw;
+  }
+
+  .last .final-form-title {
+    font-size: 4.5vw;
+  }
+
+  .last .final-form-description {
+    font-size: 1.6vw;
+  }
+
+  .last .final-start {
+    font-size: 1.7vw;
+  }
+
+  .last .final-form-fields input,
+  .last .final-form-fields button {
+    min-height: 4.5vw;
+    font-size: 1.5vw;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .last {
+    min-height: 100svh;
+  }
+
+  .last .final-scene {
+    min-height: 100svh;
+    padding: 5vw 4vw;
+  }
+
+  .last .final-label {
+    gap: 2vw;
+  }
+
+  .last .final-label img {
+    width: 4vw;
+    height: 4vw;
+  }
+
+  .last .final-label p {
+    font-size: 2.8vw;
+  }
+
+  .last .final-envelope-position {
+    width: 96.04vw;
+    height: 48.26vw;
+  }
+
+  .last .final-form {
+    width: 58%;
+    height: 80%;
+    gap: 1.5vw;
+  }
+
+  .last .final-form-title {
+    font-size: 5vw;
+  }
+
+  .last .final-form-description {
+    font-size: 1.8vw;
+  }
+
+  .last .final-start {
+    font-size: 2vw;
+  }
+
+  .last .final-form-fields {
+    width: 85%;
+    gap: 1vw;
+  }
+
+  .last .final-form-fields input,
+  .last .final-form-fields button {
+    min-height: 5vw;
+    padding: 1vw;
+    font-size: 1.8vw;
+  }
+}
+.last .final-form-fields input {
+  width: 40.9vw;
+  height: 4.7vw;
+  padding: 0.5vw 2vw;
+
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  border-radius: 1.4vw;
+  color: #ffffff;
+  background-color: rgba(108, 255, 245, 0.6);
+
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.last .final-form-fields input:focus,
+.last .final-form-fields input:focus-visible {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.last .final-form-fields input::placeholder {
+  color: #ffffff;
+  opacity: 0.8;
+}
+
+.last .final-form-fields button {
+  width: 40.9vw;
+  height: 4.7vw;
+
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  border-radius: 1.4vw;
+  background: rgba(108, 255, 245, 1);
+  color: #92002c;
+
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+
+  transition: opacity 0.25s ease;
+}
+
+.last .final-form-fields button:focus,
+.last .final-form-fields button:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.last .final-form-fields button:hover {
+  opacity: 0.8;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  width: 100%;
+  min-height: 23.1vw;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+
+  gap: 2vw;
+
+  padding: 2.7vw 2vw 2.5vw;
+
+  background-color: #111111;
+  /* border-top: 0.2vw solid #6cfff5; */
+
+  box-sizing: border-box;
+}
+
+/* =========================================
+   LEFT BLOCK
+========================================= */
+
+.footer-left {
+  width: 27%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 2vw;
+}
+
+.footer-left-top {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.footer-title {
+  margin: 0;
+
+  font-family: 'Helvetica', sans-serif;
+  font-size: 9.3vw;
+  letter-spacing: -0.06em;
+  line-height: 0.95;
+  font-weight: bold;
+
+  color: #6cfff5;
+}
+
+.footer-left-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 0.4vw;
+}
+
+.footer-link {
+  color: #6cfff5;
+  text-decoration: none;
+}
+
+/* =========================================
+   RIGHT BLOCK
+========================================= */
+
+.footer-right {
+  width: 73%;
+
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  align-items: stretch;
+
+  gap: 2vw;
+}
+
+/* TOP RIGHT */
+
+.footer-right-top {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.footer-socials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: 0.15vw;
+
+  color: #6cfff5;
+  text-decoration: none;
+}
+
+.footer-socials .bold {
+  color: #6cfff5;
+}
+
+/* BOTTOM RIGHT */
+
+.footer-right-bottom {
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 3vw;
+}
+
+.footer-you {
+  width: 33vw;
+  max-width: 100%;
+  height: auto;
+
+  object-fit: contain;
+  flex-shrink: 1;
+}
+
+.footer-soon {
+  flex-shrink: 0;
+  white-space: nowrap;
+  margin-top: 4.5vw;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .footer {
+    min-height: 27vw;
+    padding: 3vw 2vw;
+    gap: 2vw;
+  }
+
+  .footer-left {
+    width: 27%;
+  }
+
+  .footer-right {
+    width: 73%;
+  }
+
+  .footer-title {
+    font-size: 9vw;
+  }
+
+  .footer-right-bottom {
+    gap: 2vw;
+  }
+
+  .footer-you {
+    width: 32vw;
+  }
+
+  .footer-link {
+    font-size: 1.4vw;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .footer {
+    min-height: auto;
+
+    flex-direction: column;
+
+    gap: 8vw;
+    padding: 6vw 4vw 7vw;
+  }
+
+  .footer-left,
+  .footer-right {
+    width: 100%;
+  }
+
+  .footer-left {
+    gap: 5vw;
+  }
+
+  .footer-title {
+    font-size: 18vw;
+  }
+
+  .footer-left-bottom {
+    gap: 1.5vw;
+  }
+
+  .footer-link {
+    font-size: 3.5vw;
+  }
+
+  .footer-right {
+    gap: 8vw;
+  }
+
+  .footer-socials {
+    gap: 0.8vw;
+  }
+
+  .footer-socials .bold {
+    font-size: 4vw;
+  }
+
+  .footer-socials .tiny {
+    font-size: 2.8vw;
+  }
+
+  .footer-right-bottom {
+    gap: 3vw;
+  }
+
+  .footer-you {
+    width: 43vw;
+  }
+
+  .footer-soon {
+    font-size: 9vw;
+  }
+}
+
+/* =========================================
+   FOOTER HOVER ANIMATIONS
+========================================= */
+
+.footer-link,
+.footer-socials {
+  transition: opacity 0.3s ease;
+}
+
+.footer-link:hover,
+.footer-socials:hover {
+  opacity: 0.65;
+}
+
+.footer-link {
+  text-decoration: none;
+  text-decoration-color: #6cfff5;
+  text-underline-offset: 0.25vw;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .footer-link:hover {
+    text-decoration: underline;
+  }
+}
+
+/* Учитываем настройки пользователя */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-link,
+  .footer-socials {
+    transition: none;
+  }
+}
+/* =========================================
+   SECOND SCREEN ANIMATION
+========================================= */
+
+.second .table1,
+.second .table2 {
+  opacity: 0;
+  translate: 0 2vw;
+  transition:
+    opacity 0.8s ease,
+    translate 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.second .photo {
+  opacity: 0;
+  translate: -3vw 0;
+  transition:
+    opacity 0.9s ease,
+    translate 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.second .righttext {
+  opacity: 0;
+  translate: 3vw 0;
+  transition:
+    opacity 0.9s ease,
+    translate 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Когда экран появляется */
+
+.second.is-visible .table1,
+.second.is-visible .table2,
+.second.is-visible .photo,
+.second.is-visible .righttext {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Последовательное появление */
+
+.second.is-visible .table1 {
+  transition-delay: 0s;
+}
+
+.second.is-visible .table2 {
+  transition-delay: 0.15s;
+}
+
+.second.is-visible .photo {
+  transition-delay: 0.3s;
+}
+
+.second.is-visible .righttext {
+  transition-delay: 0.45s;
+}
+.basephoto,
+.prophoto {
+  pointer-events: none;
+}
+/* ОСНОВНАЯ ОБЛАСТЬ АНИМАЦИИ */
+
+.second-motion {
+  --cross-x: 53%;
+  --cross-y: 74%;
+  --rect-width: 17vw;
+  --rect-height: 8vw;
+
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.second.is-visible .second-motion {
+  opacity: 1;
+}
+
+/* ЛИНИИ */
+
+.second-motion .motion-line {
+  position: absolute;
+  display: block;
+  background-color: #e10043;
+  opacity: 0;
+  z-index: -1;
+}
+
+.motion-horizontal {
+  left: 0;
+  top: var(--cross-y);
+  width: 100%;
+  height: 1px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  z-index: -1;
+}
+
+.motion-vertical {
+  left: var(--cross-x);
+  top: 0;
+  width: 1px;
+  height: 100%;
+  transform: scaleY(0);
+  transform-origin: center top;
+  z-index: -1;
+}
+
+.motion-vertical-copy {
+  left: calc(var(--cross-x) + var(--rect-width));
+  top: 0;
+  width: 1px;
+  height: 100%;
+  transform: scaleY(0);
+  transform-origin: center top;
+  z-index: -1;
+}
+
+.motion-horizontal-copy {
+  left: 0;
+  top: calc(var(--cross-y) + var(--rect-height));
+  width: 100%;
+  height: 1px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  z-index: -1;
+}
+
+/* ТОЧКИ */
+
+.motion-dot {
+  position: absolute;
+  width: 0.65vw;
+  height: 0.65vw;
+  min-width: 5px;
+  min-height: 5px;
+  border-radius: 50%;
+  background-color: #e10043;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0);
+  z-index: 3;
+}
+
+.dot-one {
+  left: var(--cross-x);
+  top: var(--cross-y);
+}
+
+.dot-two {
+  left: calc(var(--cross-x) + var(--rect-width));
+  top: var(--cross-y);
+}
+
+.dot-three {
+  left: var(--cross-x);
+  top: calc(var(--cross-y) + var(--rect-height));
+}
+
+.dot-four {
+  left: calc(var(--cross-x) + var(--rect-width));
+  top: calc(var(--cross-y) + var(--rect-height));
+}
+
+/* НАДПИСЬ «МЫ НАУЧИМ» */
+
+.motion-label {
+  position: absolute;
+  left: calc(var(--cross-x) - 10.5vw);
+  top: calc(var(--cross-y) - 3.3vw);
+  margin: 0;
+
+  color: #e10043;
+  font-family: 'Helvetica';
+  font-size: 1.6vw;
+  letter-spacing: -0.06em;
+  line-height: 106%;
+  font-weight: bold;
+
+  opacity: 0;
+  transform: translateX(-100%);
+}
+
+/* СЛОВА ВНУТРИ ПРЯМОУГОЛЬНИКА */
+
+.motion-word-box {
+  position: absolute;
+  left: calc(var(--cross-x) + var(--rect-width) / 2);
+  top: calc(var(--cross-y) + var(--rect-height) / 2);
+
+  width: calc(var(--rect-width) - 1.5vw);
+  min-height: 4vw;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  z-index: 4;
+}
+
+.motion-word {
+  margin: 0;
+  color: #e10043;
+  font-family: 'Helvetica';
+  font-size: 1.6vw;
+  letter-spacing: -0.06em;
+  line-height: 106%;
+  font-weight: bold;
+  text-align: center;
+  white-space: normal;
+}
+
+/* ПОЯВЛЕНИЕ КРЕСТА */
+
+.second-motion.motion-cross .motion-horizontal,
+.second-motion.motion-cross .motion-vertical {
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    transform 0.55s cubic-bezier(0.65, 0, 0.35, 1),
+    opacity 0.15s ease;
+}
+
+.second-motion.motion-cross .dot-one {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  transition: 0.25s ease;
+}
+
+.second-motion.motion-cross .motion-label {
+  opacity: 1;
+  transform: translateX(0);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* РАСШИРЕНИЕ КРЕСТА В ПРЯМОУГОЛЬНИК */
+
+.second-motion.motion-rectangle .motion-vertical-copy,
+.second-motion.motion-rectangle .motion-horizontal-copy {
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    transform 0.55s cubic-bezier(0.65, 0, 0.35, 1),
+    opacity 0.15s ease;
+}
+
+.second-motion.motion-rectangle .dot-two,
+.second-motion.motion-rectangle .dot-three,
+.second-motion.motion-rectangle .dot-four {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  transition: 0.25s ease;
+}
+
+/* ПОЯВЛЕНИЕ СЛОВ */
+
+.second-motion.motion-word-visible .motion-word-box {
+  opacity: 1;
+  transition: opacity 0.35s ease;
+}
+
+/* СБРОС АНИМАЦИИ */
+
+.second-motion.motion-reset .motion-line {
+  opacity: 0;
+  transform: scale(0);
+  transition:
+    transform 0.4s ease,
+    opacity 0.25s ease;
+}
+
+.second-motion.motion-reset .motion-dot,
+.second-motion.motion-reset .motion-label,
+.second-motion.motion-reset .motion-word-box {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.second-motion.motion-reset .motion-dot {
+  transform: translate(-50%, -50%) scale(0);
+}
+.last {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
