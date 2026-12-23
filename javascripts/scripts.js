@@ -995,6 +995,7 @@ if (folderArt) {
       }
 
       message.textContent = 'ЗАЯВКА УСПЕШНО ОТПРАВЛЕНА!';
+      message.classList.add('bold');
       form.reset();
     } catch (error) {
       console.error('Ошибка отправки формы:', error);
