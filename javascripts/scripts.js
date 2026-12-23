@@ -940,9 +940,9 @@ if (folderArt) {
   observer.observe(second);
 })();
 
-// =========================================
-// 15. ОТПРАВКА ФОРМЫ + ЯНДЕКС МЕТРИКА
-// =========================================
+/* =========================================
+   ФОРМА GROOVIE — WEB3FORMS + ЯНДЕКС МЕТРИКА
+========================================= */
 
 (() => {
   'use strict';
@@ -969,15 +969,10 @@ if (folderArt) {
     message.textContent = '';
 
     try {
-      const endpoint = form.action.replace(
-        'https://formsubmit.co/',
-        'https://formsubmit.co/ajax/',
-      );
-
       const formData = new FormData(form);
       const data = Object.fromEntries(formData.entries());
 
-      const response = await fetch(endpoint, {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -988,11 +983,13 @@ if (folderArt) {
 
       const result = await response.json();
 
-      if (!response.ok || result.success !== 'true') {
-        throw new Error(result.message || 'Ошибка отправки');
+      if (!response.ok || result.success !== true) {
+        throw new Error(
+          result.message || result.body?.message || 'Ошибка отправки',
+        );
       }
 
-      // Успешная заявка — фиксируем цель в Метрике.
+      // Фиксируем успешную заявку в Яндекс Метрике.
       if (typeof window.ym === 'function') {
         window.ym(115289985, 'reachGoal', 'form_submit');
       }

@@ -720,9 +720,15 @@
 
                   <form
                     class="final-form-fields"
-                    action="https://formsubmit.co/shheblykina08@bk.ru"
+                    action="https://api.web3forms.com/submit"
                     method="POST"
                   >
+                    <input
+                      type="hidden"
+                      name="access_key"
+                      value="8e5cde2f-041a-4227-927c-3b1e5e53aad1"
+                    />
+
                     <input
                       class="medium"
                       type="text"
@@ -743,20 +749,21 @@
 
                     <input
                       type="hidden"
-                      name="_subject"
+                      name="subject"
                       value="Новая заявка GROOVIE!"
                     />
 
                     <input
-                      type="text"
-                      name="_honey"
+                      type="checkbox"
+                      name="botcheck"
                       style="display: none"
                       tabindex="-1"
-                      autocomplete="off"
                     />
 
                     <button class="medium" type="submit">Записаться</button>
                   </form>
+
+                  <p class="final-form-message" aria-live="polite"></p>
 
                   <p class="final-form-message" aria-live="polite"></p>
                 </div>
